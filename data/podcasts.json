@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T18:13:24.141Z",
+  "updatedAt": "2026-11-29T18:40:27.030Z",
   "podcasts": [
     {
       "id": "chapo-trap-house",
@@ -210,6 +210,15 @@
       "rss": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/bc7f369b-dce6-43c2-897e-ae2d0145ca12/podcast.rss",
       "episodes": [
         {
+          "id": "c84cf2d5f92cc091",
+          "title": "CZM Rewind: CZM Book Club: \"John Simnel's First Goshawk\" by Tegan Moore",
+          "description": "Margaret reads you a story about a boy who could have been king but instead talks to birds.\n Original Air Date: 08.11.2024\nSee omnystudio.com/listener for privacy information.",
+          "publishedAt": "2026-11-29T05:00:00.000Z",
+          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/5b8a9436-5457-4e4c-ba00-b510016bf3a3/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
+          "duration": "1397",
+          "link": "https://omny.fm/shows/it-could-happen-here/czm-rewind-czm-book-club-john-simnels-first-goshawk-by-tegan-moore"
+        },
+        {
           "id": "2ecffc70a9146d9d",
           "title": "CZM Rewind: Why DSA Keeps Winning",
           "description": "Garrison talks with Grace Mausser, co-chair of the New York City chapter of DSA, about the chapter’s on-the-ground organizing strategy, DSA’s relationship to the democratic party, and what their electoral wins could mean for building working class power. \n Original air date: 07.29.26\n Resources:\n https://socialists.nyc/\n https://www.dsausa.org/\n https://podcasts.apple.com/ru/podcast/the-dsa-red-scare/id1449762156?i=1000777008325 \nSee omnystudio.com/listener for privacy information.",
@@ -289,15 +298,6 @@
           "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/9b105305-fab8-4ee8-97ca-b508004ffe31/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
           "duration": "4490",
           "link": "https://omny.fm/shows/it-could-happen-here/executive-disorder-everything-breaks-rohingya-genocide-mamdani-disbands-srg"
-        },
-        {
-          "id": "a176da1ed58fe060",
-          "title": "Repression in Iran ",
-          "description": "James is joined by Gordayeen to talk about the Iranian state’s repressive tactics and the failure of the USA and ISrael to diminish the capacity for state violence \nSources:\n https://hengaw.org/ \n https://www.theamargi.com/ \n  \nSee omnystudio.com/listener for privacy information.",
-          "publishedAt": "2026-11-19T05:00:00.000Z",
-          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/acdb017c-4788-497d-b700-b507002b32dd/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
-          "duration": "2546",
-          "link": "https://omny.fm/shows/it-could-happen-here/repression-in-iran"
         }
       ]
     },
