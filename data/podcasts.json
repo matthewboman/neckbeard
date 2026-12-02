@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:22:21.938Z",
+  "updatedAt": "2026-12-02T07:56:29.090Z",
   "podcasts": [
     {
       "id": "chapo-trap-house",
@@ -9,6 +9,15 @@
       "link": "https://www.patreon.com/chapotraphouse",
       "rss": "https://feeds.soundcloud.com/users/soundcloud:users:211911700/sounds.rss",
       "episodes": [
+        {
+          "id": "8bc058e2cb1cf5be",
+          "title": "1093 - Very Special Boys feat. Timothy Faust (12/1/26)",
+          "description": "Timothy Faust of Defector returns to Chapo for a deep dive into the fight for Medicare for All. Timothy gives a rundown of several theoretical M4A plans floating around, the ways many of them fall short, and the potential for something resembling single-payer to pass under a potential Democratic majority in 2028. We also talk about the Searchlight Institute’s attempts to water down Medicare for All, the worrying possibility of ObamaCare round two, and the need to finally fight the AMA and the health insurance industry.\n\nCheck out Timothy’s newsletter: https://buttondown.com/error \n\nGet involved with the DSA Medicare for All Campaign!: https://bit.ly/dsam4a2027",
+          "publishedAt": "2026-12-02T04:28:07.000Z",
+          "audio": "https://dts.podtrac.com/redirect.mp3/feeds.soundcloud.com/stream/2448537864-chapo-trap-house-1093-very-special-boys-feat.mp3",
+          "duration": "01:11:32",
+          "link": "https://soundcloud.com/chapo-trap-house/1093-very-special-boys-feat"
+        },
         {
           "id": "b84aaeebbfcf598f",
           "title": "BONUS - WTO/99 feat. Ian Bell & Alex Megaro",
@@ -89,15 +98,6 @@
           "audio": "https://dts.podtrac.com/redirect.mp3/feeds.soundcloud.com/stream/2418976371-chapo-trap-house-movie-mindset-48-barry-lyndon.mp3",
           "duration": "02:40:20",
           "link": "https://soundcloud.com/chapo-trap-house/movie-mindset-48-barry-lyndon"
-        },
-        {
-          "id": "a632e46a061f8f4e",
-          "title": "1079 - The Smiley Face Killers feat. Katherine Krueger (10/12/26)",
-          "description": "Katherine is back to talk about animals with Will and Felix again, including the bizarre story of a Chicago billionaire paying for a rat infestation. We then return to the ongoing fractures in Mamdani’s base, as a recent ICE shooting makes his decision to keep Jessica Tisch even harder to defend. Lastly, we discuss the recent raid on Ilhan Omar’s house, plus the absolute dumbest dirty trick in right-wing history.\n\nPitch Katherine pieces for The Intercept at katherine.krueger@theintercept.com \n\nJoin us on Fri, Oct 16 at the ErF Gallery for a live screening of Chunks followed by a live talkback featuring Will, Hesse & Podcast About List, tickets here: https://www.erf.nyc/events/chapo-trap-house-screening",
-          "publishedAt": "2026-10-13T04:09:02.000Z",
-          "audio": "https://dts.podtrac.com/redirect.mp3/feeds.soundcloud.com/stream/2418045549-chapo-trap-house-1079-the-smiley-face-killers.mp3",
-          "duration": "01:37:30",
-          "link": "https://soundcloud.com/chapo-trap-house/1079-the-smiley-face-killers"
         }
       ]
     },
@@ -210,6 +210,24 @@
       "rss": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/bc7f369b-dce6-43c2-897e-ae2d0145ca12/podcast.rss",
       "episodes": [
         {
+          "id": "4b51a1a1982747e1",
+          "title": "The State of the Anti-Data Center Movement",
+          "description": "Kevin discusses the anti-data center movement, from the results of the 2026 general election to the forces pushing for data center proliferation, concluding with an interview with local farmer and organizer Jacob Roloff. \n  \n Sources:\n  \nhttps://www.oregonlive.com/hillsboro/2015/07/this_is_what_blight_looks_like.html\n https://www.oregonlive.com/hillsboro/2015/09/proposed_north_hillsboro_indus.html\n https://www.streetroots.org/news-stories/2026/09/30/how-revelations-like-450m-tax-breaks-created-a-powerful-opposition-movement-against-oregon-data-centers/\n https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-supports-moratoriums-on-data-center-development\n https://ballotpedia.org/Data_center-related_ballot_measures,_2026\n https://www.texastribune.org/2026/07/22/texas-james-talarico-data-centers-regulation-senate-2026/\n https://x.com/elonmusk/status/2117862462976594112\n https://www.pogo.org/investigates/boom-in-major-ai-company-spending-on-lobbyists\n https://issueone.org/articles/lobbying-disclosures-reveal-big-tech-spends-more-than-226000-per-day-to-buy-influence/\n https://www.npr.org/2026/11/05/nx-s1-6031987/stock-markets-ai-midterm-elections\n https://www.london.edu/think/ai-bubble-about-to-burst\n https://www.wweek.com/news/state/2026/08/11/big-donation-from-electrical-workers-puts-kotek-in-a-difficult-spot/\n https://www.opb.org/article/2026/09/08/oregon-data-centers-tina-kotek-politics-climate/\n https://www.wsj.com/tech/ai-data-center-job-creation-48038b67?mod=hp_lead_pos9\n https://www.opb.org/article/2026/03/03/hillsboro-will-not-get-more-industrial-land-for-high-tech-data-centers/\n https://natureforward.org/data-centers-are-said-to-create-jobs-but-people-need-to-know-what-kind-and-how-many/\n https://youtube.com/shorts/jTTaFAwxsys?si=U_VFfxEg2de8nS7o\n https://www.oracle.com/news/announcement/blog/closed-loop-cooling-in-oracle-ai-data-centers-2026-02-09/\n https://www.forbes.com/sites/maryroeloffs/2026/11/02/data-centers-are-key-issue-in-midterm-battleground-states-as-household-electric-rates-soar/\n https://arxiv.org/pdf/2411.09786\n https://www.reuters.com/business/energy/us-data-center-power-use-could-nearly-triple-by-2028-doe-backed-report-says-2024-12-20/\n https://environmentamerica.org/center/resources/data-centers-are-driving-a-surge-in-fossil-fuel-plants/\n https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/\n https://yaleclimateconnections.org/2026/10/why-the-naacp-is-suing-xai/\n https://www.eesi.org/articles/view/data-centers-are-contributing-to-pfas-forever-chemical-pollution\n https://www.epa.gov/pfas/our-current-understanding-human-health-and-environmental-risks-pfas\n https://grist.org/accountability/the-trump-administrations-data-center-push-could-open-the-door-for-new-forever-chemicals/\n https://www.congress.gov/bill/119th-congress/senate-bill/5653/text\n https://www.theguardian.com/us-news/2026/nov/26/senate-permitting-bill-clean-water\n https://www.congress.gov/bill/119th-congress/senate-bill/5653/text\n https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst\n https://grist.org/energy/what-congress-bill-to-speed-up-energy-projects-would-mean-for-you-permitting-reform-baaja/\n https://www.thenation.com/article/politics/senate-permitting-bill-big-tech-big-oil/\n https://time.com/article/2026/11/10/permitting-bill-data-centers/\n https://www.nrdc.org/media/baaja-will-make-it-easier-and-faster-build-data-centers\n https://narf.org/wordpress/wp-content/uploads/2026/10/20261017_BAAJA_Tribes_Claim_vs_Fact_FINAL.pdf\n https://www.searchlightinstitute.org/wp-content/uploads/2026/10/MEMO-The-Bipartisan-American-Affordability-and-Jobs-Act-BAAJA-is-a-Good-Deal.pdf\n https://www.nytimes.com/2025/09/17/us/politics/democrats-liberals-jentleson-searchlight.html\n https://www.levernews.com/the-moderate-think-tank-backed-by-ai-money/\n https://www.sierraclub.org/loma-prieta/blog/2026/11/baaja-permitting-bill-would-lock-pollution-and-lock-out-public\n https://truthout.org/articles/indigenous-community-quickly-mobilized-as-fire-raged-on-oregon-reservation/\n https://www.nytimes.com/2026/07/09/us/data-centers-native-american-tribes.html\n https://www.theguardian.com/us-news/2026/nov/24/climate-scientists-lawmakers-baaja\n https://www.pewresearch.org/short-reads/2026/09/22/americans-views-of-data-centers-have-turned-more-negative/\n https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries\n https://thehill.com/policy/energy-environment/6250766-permitting-reform-bill-baaja-house/\n \nSee omnystudio.com/listener for privacy information.",
+          "publishedAt": "2026-12-02T05:00:00.000Z",
+          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/220705f3-2877-437f-ad02-b51301771511/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
+          "duration": "2376",
+          "link": "https://omny.fm/shows/it-could-happen-here/the-state-of-the-anti-data-center-movement"
+        },
+        {
+          "id": "b0e27f228fb1f77e",
+          "title": " From Strike to Coop: The Story of the Pittsburgh Progress",
+          "description": "Mia talks with four founding members of the Pittsburgh Progress about how America's longest strike of the 2020's produced an experiment in joint worker and community owned media.\n Links:\n  \nPittsburghProgress.com\n https://tinyurl.com/progresspgh\n https://tinyurl.com/giftofprogress\n business@pittsburghprogress.com\n @pittsburghprogress.bsky.social\n \nSee omnystudio.com/listener for privacy information.",
+          "publishedAt": "2026-12-01T05:38:02.000Z",
+          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/c826cfd3-e954-45fc-8248-b513005b985f/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
+          "duration": "3384",
+          "link": "https://omny.fm/shows/it-could-happen-here/from-strike-to-coop-the-story-of-the-pittsburgh-progress"
+        },
+        {
           "id": "8b9ec28ca5081153",
           "title": "Mike Lee Hates Everything You Love ",
           "description": "In a rerun of a 2025 It Could Happen Here Episode, James explains to Garrison why Mike Lee hates public lands and the nefarious nonsense he has attempted to try and transfer them to private ownership.\n https://www.energy.senate.gov/2025/10/lee-bill-fights-back-against-biden-s-border-chaos-destroying-america-s-parks-and-public-lands \nhttps://www.sierraclub.org/press-releases/2025/11/sierra-club-statement-trump-s-nomination-steve-pearce-lead-blm \nhttps://www.msnbc.com/rachel-maddow-show/maddowblog/kathleen-sgamma-withdraws-jan-6-criticism-came-public--rcna200699 \nhttps://recreationroundtable.org/wp-content/uploads/2025/01/ORR-Burgum-Nomination-Letter-of-Support-Final.pdf \nhttps://twitter.com/BasedMikeLee \nhttps://www.opensecrets.org/members-of-congress/mike-lee/summary?cid=N00031696 \nhttps://www.energy.senate.gov/services/files/0DED04C4-18C7-4C1F-BCE4-DD5B79FB0264 \nhttps://www.jstor.org/stable/14646 \nSee omnystudio.com/listener for privacy information.",
@@ -280,24 +298,6 @@
           "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f2b95a3b-24fb-446d-bf98-b49f00dc3cc3/972d3aa2-a27c-4b49-b95b-b509004b65c0/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
           "duration": "1744",
           "link": "https://omny.fm/shows/natural-causes/the-interior-departments-5-year-plan"
-        },
-        {
-          "id": "f428f23a0ccaf74a",
-          "title": "The State as Organized Crime With Andrew",
-          "description": "Andrew and Mia discuss a model of the state functioning as a large scale organized crime operation.\n Sources:\n  \nCharles Tilly , War Making and State Making as Organized Crime\n Peter Gelderloos, Worshiping Power\n \nSee omnystudio.com/listener for privacy information.",
-          "publishedAt": "2026-11-23T05:00:00.000Z",
-          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/5365233f-3040-4cdb-8647-b50b002e6799/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
-          "duration": "2116",
-          "link": "https://omny.fm/shows/it-could-happen-here/the-state-as-organized-crime-with-andrew"
-        },
-        {
-          "id": "dcb82f631688e7b2",
-          "title": "CZM Book Club: \"Organizing Social Spaces as if Social Relations Matter,\" by Cindy Barukh Milstein (Part Three of Three)",
-          "description": "Margaret finishes reading you some non-fiction with advice for organizers\nSee omnystudio.com/listener for privacy information.",
-          "publishedAt": "2026-11-22T05:00:00.000Z",
-          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/708acf1a-c745-4a83-855e-b50a0041f63e/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
-          "duration": "2131",
-          "link": "https://omny.fm/shows/it-could-happen-here/czm-book-club-organizing-social-spaces-as-if-social-relations-matter-by-cindy-barukh-milstein-part-three-of-three"
         }
       ]
     },
@@ -410,6 +410,15 @@
       "rss": "https://feeds.megaphone.fm/SLT6250292033",
       "episodes": [
         {
+          "id": "87b9c892065711f9",
+          "title": "Savage Lovecast Episode 1047",
+          "description": "A woman has been with her boyfriend mostly monogamously for 7 years. But sometimes they bring in a special guest, or he goes to a sex party with her permission. She is supportive of the theory of open relationships, but the actual practice sometimes leaves her wrecked with jealousy. \n\nA mother in a rural Australian town has a 13 year-old son. He is newly out as bi, and they are all struggling with how and when he should come out at school. When another kid came out, it went poorly. How can she help him and protect her son?\n\nOur guest this week is comedian Adam Conover, host of \"Adam Ruins Everything\", \"Factually!\", and his new special \"Big Divorce Energy.\" He and Dan talk about his amicable break-up, coming out as bi, and the irrepressible, but somehow also oppressed force of straight male sexual energy. They also take a call from a woman whose husband insists that if she has sex with him every day for a solid month, it will cure his erectile dysfunction. There's a little of this conversation on the micro and the whole thing is on the Magnum. \n\nAnd, is there an ecologically sound way to dispose of your pile of old, broken, gnarly sex toys? \n\n\n\n\n\n\n\nSex Toy Recycling Hotline!\n\n206-302-2064\n\nQ@Savage.Love\n\nClick HERE.\n\n\n\n\n\nThis episode is brought to you by Squarespace. They make it easy to build a website or blog. Give it a whirl at Squarespace.com/Savage and if you want to buy it, use the code Savage for a 10% off your first purchase.\n\nThis episode is brought to you by Helix Sleep. Right now, Helix is offering up to 30% off site wide exclusively for Lovecast listeners. Go to HelixSleep.com/Savage. With Helix, better sleep starts now. \n\nThis episode is brought to you by Mars Men- supplements that support healthy levels of testosterone. For a limited time, Lovecast listeners get 50% off for life AND 3 free gifts when you use the code Savage at MenGoToMars.com.",
+          "publishedAt": "2026-12-01T12:00:00.000Z",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/mgln.ai/e/818/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SLT9849727260.mp3",
+          "duration": "3449",
+          "link": ""
+        },
+        {
           "id": "f73ff4dd6192000b",
           "title": "After Action Report #57",
           "description": "At the Schwelle festival in Austria, the day starts with yoga and then moves on to kink workshops.Dance Class -with hair pulling 101. A class on vampire gloves.\n\nBut Kevin has a fear of water so he was all in on the drowning…\n\n\n\nHear all about it.\n\n\n\nIf you have a tale of erotic courage, don’t keep it to yourself!\n\nWrite about it and send it to us: Q@Savage.Love.\n\n\n\nThis episode is brought to you by Dipsea: an app full of hundreds of short, sexy audio stories designed by women for women. Get an extended 30 day free trial plus 25% off an annual subscription when you go to dipseastories.com/savage.",
@@ -488,15 +497,6 @@
           "publishedAt": "2026-10-30T11:00:00.000Z",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/mgln.ai/e/818/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SLT3938593342.mp3",
           "duration": "1175",
-          "link": ""
-        },
-        {
-          "id": "a21ed8e038d13396",
-          "title": "Savage Lovecast Episode 1042",
-          "description": "A bisexual woman has started dating a lady for the first time. She doesn't feel much sexual spark. Is it because of the baggy, unflattering clothes her girlfriend wears? \n\nIs it ever appropriate to ask your doctor out? Your nurse? A woman wrings her hands over the ethics of leaving a thank-you note with her phone number on it for Max, the hot radiologist. \n\nOn the Magnum, it's everybody's favorite gay former Mormon humor writer, Eli McCann! His new novel \"Stitched\" is on the NYT bestsellers list. And because there's Mormonism in the air, we got two calls from listeners about the Latter Day Saints. One is from a woman in her late 20s, newly divorced and free from the church. She wants to know how to embrace her sexuality. And another is from a mother whose daughter has Mormon friends, and they are trying to woo her into the hive. The mother is horrified. Should she be? \n\nA non-binary AFAB person has no desire to try to pass as a man. But they like pretending they have a small dick, and then have their boyfriend degrade and insult them.They both like it when he uses transphobic slurs as part of their dirty talk and role play. Cool? \n\n\n\n\n\nQ@Savage.Love\n\n⁠Click me! ⁠\n\n206-302-2064\n\nThis episode is brought to you by VB Health, Doctor-formulated supplements that work . To learn more about Load Boost, Drive Boost and Soaking Wet and to get 10% off, visit ⁠VB.Health⁠ when you use the code Savage.\n\nThis episode is brought to you by the Toler Financial Group. For money advice that thinks outside the closet, schedule a judgement free consultation with the team at Toler Financial Group today at ⁠tolerfinancialgroup.com/savage⁠\n\nThis episode is brought to you by Mack Weldon: timeless, innovative menswear to help you move throughthe day with confidence. Get 20% off your first order of $125 or more, with promo code SAVAGE at ⁠MackWeldon.com⁠",
-          "publishedAt": "2026-10-27T11:00:00.000Z",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/mgln.ai/e/818/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SLT6593315550.mp3",
-          "duration": "3195",
           "link": ""
         }
       ]
