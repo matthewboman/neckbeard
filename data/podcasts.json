@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:42:44.148Z",
+  "updatedAt": "2026-12-07T23:48:00.768Z",
   "podcasts": [
     {
       "id": "chapo-trap-house",
@@ -210,6 +210,24 @@
       "rss": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/bc7f369b-dce6-43c2-897e-ae2d0145ca12/podcast.rss",
       "episodes": [
         {
+          "id": "d3ba14c7cdb30f5a",
+          "title": "All Cyclists Are Beautiful",
+          "description": "James talks about anti e bike attitudes among cyclists, how San Diego is criminalizing kids riding bikes, and how we keep each other safe while building a better bike community.\n  \n Sources:\n  https://cal.streetsblog.org/2026/04/16/mayor-glorias-budget-has-deep-cuts-for-safety-and-bicycle-program-for-the-san-diego-department-of-transportation  \n \nhttps://sd.streetsblog.org/2026/11/04/grace-period-ends-for-san-diego-county-e-bike-ordinance/\n \nhttps://www.sandiego.gov/police/bike-safety \n \nhttps://www.latimes.com/projects/la-county-sheriff-bike-stops-analysis/ \n \nhttps://www.sandiego.gov/sites/default/files/sdpd-ripa-presentation-220124.pdf \n \nhttps://www.sfchronicle.com/projects/2026/california-police-stops-data/ \n \nhttps://www.10news.com/news/local-news/escondido-police-officer-granted-misdemeanor-diversion-for-fatal-on-duty-crash \n \nhttps://atlantablackstar.com/wp-content/uploads/2026/07/Estate_of_Jacob_Illian_et_al_v_City_of_Escondido_et_al__casdce-26-03448__0001.0.pdf \n \nhttps://share.articulate.com/kWcK8RCkiY6fspXHcJ8J3#/ \n \nhttps://www.bicycling.com/news/a39895024/san-diego-trashes-bicycles-owned-by-homeless-residents/ \n \nhttps://www.sandiegocounty.gov/content/dam/sdc/grandjury/reports/2025-2026/shifting-gears/Shifting%20Gears%20Final.pdf \n \nhttps://www.sandiegouniontribune.com/2026/11/28/proposal-to-add-900-new-miles-of-san-diego-bike-lanes-could-set-city-up-for-years-of-neighborhood-fights/?share=adhd2igsittnouhgotsi \n \nhttps://cal.streetsblog.org/2026/09/04/30th-street-bike-lanes-in-san-diego-set-another-record-for-riders \n \nhttps://www.nytimes.com/2026/11/23/nyregion/citi-bike-price-drops-nyc.html \n  \nSee omnystudio.com/listener for privacy information.",
+          "publishedAt": "2026-12-07T13:00:00.000Z",
+          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f2b95a3b-24fb-446d-bf98-b49f00dc3cc3/c9223cde-19d9-40df-80ea-b51601791dba/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
+          "duration": "1602",
+          "link": "https://omny.fm/shows/natural-causes/all-cyclists-are-beautiful"
+        },
+        {
+          "id": "69cc17afe39b3f5b",
+          "title": "The Onion Holiday Bowl (an interview with Ben Collins)",
+          "description": "Robert sits down with Onion boss Ben Collins to discuss his ambitious plans to host a college bowl game and the trials of running an independent newspaper in 2026.\nSee omnystudio.com/listener for privacy information.",
+          "publishedAt": "2026-12-07T05:00:00.000Z",
+          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/e6869213-c47b-4eee-89a8-b5190019a14e/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
+          "duration": "1799",
+          "link": "https://omny.fm/shows/it-could-happen-here/the-onion-holiday-bowl-an-interview-with-ben-collins"
+        },
+        {
           "id": "eb75562bc07fa176",
           "title": "CZM Book Club: \"Eyes Don't Melt\" by Meagan Kane",
           "description": "Margaret reads you a very Minneapolis body horror story about how to refuse a federal occupation\nSee omnystudio.com/listener for privacy information.",
@@ -280,24 +298,6 @@
           "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/a6e6dbaa-f900-4db0-85d9-b5110174ad8b/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
           "duration": "2533",
           "link": "https://omny.fm/shows/it-could-happen-here/cop31-ends-with-delayed-climate-action"
-        },
-        {
-          "id": "c84cf2d5f92cc091",
-          "title": "CZM Rewind: CZM Book Club: \"John Simnel's First Goshawk\" by Tegan Moore",
-          "description": "Margaret reads you a story about a boy who could have been king but instead talks to birds.\n Original Air Date: 08.11.2024\nSee omnystudio.com/listener for privacy information.",
-          "publishedAt": "2026-11-29T05:00:00.000Z",
-          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/5b8a9436-5457-4e4c-ba00-b510016bf3a3/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
-          "duration": "1397",
-          "link": "https://omny.fm/shows/it-could-happen-here/czm-rewind-czm-book-club-john-simnels-first-goshawk-by-tegan-moore"
-        },
-        {
-          "id": "2ecffc70a9146d9d",
-          "title": "CZM Rewind: Why DSA Keeps Winning",
-          "description": "Garrison talks with Grace Mausser, co-chair of the New York City chapter of DSA, about the chapter’s on-the-ground organizing strategy, DSA’s relationship to the democratic party, and what their electoral wins could mean for building working class power. \n Original air date: 07.29.26\n Resources:\n https://socialists.nyc/\n https://www.dsausa.org/\n https://podcasts.apple.com/ru/podcast/the-dsa-red-scare/id1449762156?i=1000777008325 \nSee omnystudio.com/listener for privacy information.",
-          "publishedAt": "2026-11-27T05:00:00.000Z",
-          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/a6cccea7-a330-4a39-be00-b50c01335d50/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
-          "duration": "2603",
-          "link": "https://omny.fm/shows/it-could-happen-here/czm-rewind-why-dsa-keeps-winning"
         }
       ]
     },
@@ -410,6 +410,15 @@
       "rss": "https://feeds.megaphone.fm/SLT6250292033",
       "episodes": [
         {
+          "id": "36cc3f5cfeca0459",
+          "title": "Savage Lovecast Episode 1048",
+          "description": "Fingering! Let’s have a definition please. Does it always, only mean finger-banging? This caller needs to know!\n\nA woman has had a lot of sex in her life so far. She knows there’s a cultural disparity between how women and men who have high body counts are perceived. Are there women out there who feel no shame about having a lot of sex partners?\n\nOn the Magnum, Dan interviews Laura LeBleu, creator of the fabulous Geezer Magazine-a print publication just for Gen X. LeBleu writes about going to a sex party for the first time, and how her generation moved from no discussion of consent to a hearty embrace of it.\n\nA man has started dating his “dream girl.” She is a sex worker, and he grapples with worry over his potential exposure to STIs. He respects her work, but wants to keep safe.\n\n\n\nQ@Savage.Love\n\n206-302-2064\n\nClick ⁠here⁠\n\n\n\nBeducated brings pleasure-based sex education right to your bedroom. Kick off your best sex life with Beducated’s awesome,  two minute quiz at ⁠https://beducate.me/savage ⁠\n\nUse code SAVAGE for 50% off your yearly pass, locked in for life. \n\nThis episode is brought to you by VB Health, Doctor-formulated supplements that work . To learn more about Load Boost, Drive Boost and Soaking Wet and to get 10% off, visit ⁠VB.Health⁠ when you use the code Savage.\n\nToday’s episode is brought to you by Topped Toys, makers of the Mare Maker, the Artemis, and other thoughtfully designed toys made from ultra-soft platinum silicone. Get 10% off your first order at ⁠ToppedToys.com/Savage⁠.\n\n\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+          "publishedAt": "2026-12-07T12:00:00.000Z",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/mgln.ai/e/818/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SLT3992521132.mp3",
+          "duration": "3345",
+          "link": ""
+        },
+        {
           "id": "3b487410f5b78cd7",
           "title": "After Action Report #58",
           "description": "While at a gathering of burning man style people, our hero Roy stayed up all night, sober, keeping his very not sober friend safe. His gal started massaging his perineum. It was the magic button! He felt waves of energy all throughout his body. \n\n\n\nIs Dan too uptight to experience this? \n\nHear their groovy conversation. \n\n\n\nDid you experience something so sexy and awesome? Write us about it: Q@Savage.Love\n\n\n\n\n\nThis episode is brought to you by VB Health, Doctor-formulated supplements that work . To learn more about Load Boost, Drive Boost and Soaking Wet and to get 10% off, visit ⁠VB.Health⁠ when you use the code Savage.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
@@ -489,15 +498,6 @@
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/mgln.ai/e/818/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SLT2624103611.mp3",
           "duration": "1033",
           "link": ""
-        },
-        {
-          "id": "51ade3a075a2af85",
-          "title": "Savage Love Episode 1043",
-          "description": "Oh my god you guys it’s the quickies show!You called. Asked fast. Dan kept answers shorter than usual.\n\nEnjoy.\n\n\n\n\n\nPhew! Now you can long-winded again. \n\nCall or text 206-302-2064\n\nEmail: Q@Savage.Love with your recorded question. \n\nOr click ⁠here⁠. \n\nTake your time.\n\n\n\n This episode is brought to you by Helix Sleep. Right now, Helix is offering 27% off site wide exclusively for Lovecast listeners. Go to ⁠HelixSleep.com/Savage⁠. With Helix, better sleep starts now. \n\nThis episode is brought to you by Squarespace. They make it easy to build a website or blog. Give it a whirl at ⁠Squarespace.com/Savage⁠ and if you want to buy it, use the code Savage for a 10% off your first purchase.\n\n\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
-          "publishedAt": "2026-11-03T12:00:00.000Z",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/mgln.ai/e/818/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SLT6029293626.mp3",
-          "duration": "2942",
-          "link": ""
         }
       ]
     },
@@ -509,6 +509,15 @@
       "link": "https://siriusxm.com",
       "rss": "https://feeds.simplecast.com/Fa0PP4fl",
       "episodes": [
+        {
+          "id": "90ce57abed111933",
+          "title": "#210 - Kate Berlant",
+          "description": "Kate Berlant returns to the pod to discuss her new special “Parmesan” (HBO Max), getting wrecked on social media comments, the intimacy of sending music to someone, her natural penchant for exaggerated faces, what straight men could learn from lesbians, the natural distance that exists between men and women, getting carried away with small talk with strangers, celebrity restaurants, and much more. Kate and Stav help callers including an adopted man whose biological mother reached out to him on Instagram after lurking his profile for 13 years, and a man who feels sad and excluded after he passed his old FWB to his bro and they started dating each other.\nWatch Kate Berlant’s new special “Parmesan” on HBO Max: https://www.hbomax.com/movie/bdfe0d97-1cad-4efe-8637-ef6ff38b111e\nSee Kate Berlant live and follow her on social media:\nhttps://kateberlant.com/\nhttps://www.instagram.com/kateberlant/\nhttps://x.com/kateberlant\nThanks to our sponsors!!\nChubbies: www.chubbiesshorts.com/stavvy code STAVVY\nVisible - https://www.visible.com/ SWITCH NOW!\n😏 Buy the Stavvy Baby 2027 calendar! https://shop.stavvy.biz/\n☎️ Want to be a part of the show? Call 904-800-STAV and leave a voicemail to get advice!\n🎤 Watch Uncle Stav on Netflix: https://www.netflix.com/title/82055929\n‼️ Bonus episodes every week! Unlock exclusive, Patreon-only episodes at https://www.patreon.com/stavvysworld\n🎟️ See Stavvy live!! https://stavvy.biz/ for tickets\n \nHosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+          "publishedAt": "2026-12-07T11:00:00.000Z",
+          "audio": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/82f5c3c5-d3d7-4f39-9c33-33a6888cfaf1/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=82f5c3c5-d3d7-4f39-9c33-33a6888cfaf1&feed=Fa0PP4fl",
+          "duration": "01:45:24",
+          "link": "https://siriusxm.com"
+        },
         {
           "id": "5bb648151151e966",
           "title": "Bonus #209 - Live Call Show Vol. 47 [PATREON PREVIEW]",
@@ -588,15 +597,6 @@
           "publishedAt": "2026-11-05T11:00:00.000Z",
           "audio": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/ead034d4-004e-451e-be10-8d489fc512a6/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=ead034d4-004e-451e-be10-8d489fc512a6&feed=Fa0PP4fl",
           "duration": "00:17:20",
-          "link": "https://siriusxm.com"
-        },
-        {
-          "id": "208f939322f217b1",
-          "title": "#205 - Esther Povitsky and Jordan Jensen",
-          "description": "Esther Povitsky and Jordan Jensen return to the pod to discuss Jordan's current mental state, Esther's love of motherhood, being the fun aunt or uncle, men vs. women in SLAA meetings, fully abstaining from everything to avoid fully indulging in everything, Stav's UberEats history, and much more. Esther, Jordan and Stav help callers including a woman whose hypochondriac mom is falling for an $80k blood transfusion scam, and a woman who wants tips on exploiting her pathetic paypig ex's findom kink.\nFollow Esther Povitsky on social media:\nhttps://www.instagram.com/esthermonster\nhttps://www.tiktok.com/@esthermonster\nFollow Jordan Jensen on social media:\nhttps://www.jordanjensencomedy.com/\nhttps://www.youtube.com/@jordanjensenlolstop  \nhttps://www.instagram.com/jordanjensenlolstop/\nhttps://www.facebook.com/jordan.cosentinijensen\nThanks to our sponsors!\nVisible - https://www.visible.com/ SWITCH NOW!\nTwisted Tea - https://www.twistedtea.com/locations Keep It Twisted!!\nRidge - https://www.Ridge.com/STAVVY\n☎️ Want to be a part of the show? Call 904-800-STAV and leave a voicemail to get advice!\n🎤 Watch Uncle Stav on Netflix: https://www.netflix.com/title/82055929\n‼️ Bonus episodes every week! Unlock exclusive, Patreon-only episodes at https://www.patreon.com/stavvysworld\n🎟️ See Stavvy live!! https://stavvy.biz/ for tickets\n \nHosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-          "publishedAt": "2026-11-02T11:00:00.000Z",
-          "audio": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/6bdd8b36-b1d3-45ad-9534-3b5e22425679/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=6bdd8b36-b1d3-45ad-9534-3b5e22425679&feed=Fa0PP4fl",
-          "duration": "01:39:17",
           "link": "https://siriusxm.com"
         }
       ]
