@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:51:50.484Z",
+  "updatedAt": "2026-12-15T07:36:53.575Z",
   "podcasts": [
     {
       "id": "chapo-trap-house",
@@ -9,6 +9,15 @@
       "link": "https://www.patreon.com/chapotraphouse",
       "rss": "https://feeds.soundcloud.com/users/soundcloud:users:211911700/sounds.rss",
       "episodes": [
+        {
+          "id": "0365711ab1b57ce8",
+          "title": "1097 - HD Pics of Gene Simmons Hair feat. Ike Barinholtz (12/14/26)",
+          "description": "Ike Barinholtz (Mad TV, The Studio) joins us for a roundup of recent AI news, including a long New York Times piece about a guy who uses Claude as his wingman. We also look at the Make-a-Wish-ification of the Trump presidency, billionaires with rules for their nannies, Matt Walsh wanting GTA 6 to have children in it, and how Ike prepared for the role of Elon Musk in Artificial.\n\nStill time to send questions for our end-of-year call-in show. Email a 30-seconds-or-less recording of a question to: calls@chapotraphouse.com!",
+          "publishedAt": "2026-12-15T04:13:56.000Z",
+          "audio": "https://dts.podtrac.com/redirect.mp3/feeds.soundcloud.com/stream/2457238440-chapo-trap-house-1097-hd-pics-of-gene-simmons.mp3",
+          "duration": "01:07:29",
+          "link": "https://soundcloud.com/chapo-trap-house/1097-hd-pics-of-gene-simmons"
+        },
         {
           "id": "e7dc9332c6f3e012",
           "title": "BONUS: Major League feat. Tipping Pitches",
@@ -89,15 +98,6 @@
           "audio": "https://dts.podtrac.com/redirect.mp3/feeds.soundcloud.com/stream/2426675175-chapo-trap-house-1083-voteball-internacional.mp3",
           "duration": "01:21:48",
           "link": "https://soundcloud.com/chapo-trap-house/1083-voteball-internacional"
-        },
-        {
-          "id": "7a300d7b31afec25",
-          "title": "1081 - Bucket Bunnies feat. Pendejo Time (10/20/26)",
-          "description": "In what critics are calling the most on-topic episode in Chapo history, Jake and Thomas of Pendejo Time join us to explain what a “line wife” and a “bucket bunny” is, and how these subcultures have found their way into TikTok virality. We also talk about the Air Force tech that died by falling at a football game, Call of Duty, The Blind Side, and the right wing’s attempt to rebrand themselves as “sensitive young men.” \n\nWe have Chunks screenings @ Alamo Drafthouses across the country:\n\n11/9 - San Francisco CA, Q&A with Amber Frost and Nate Fisher\nhttps://drafthouse.com/sf/event/live-q-a-chunks\n\n11/11 - Austin TX, Q&A with Chris Wade hosted by Jake Rhodes\nhttps://drafthouse.com/austin/event/live-q-a-chunks\n\n11/12 - Denver CO, Q&A with Amber, Chris & Nate\nhttps://drafthouse.com/denver/event/live-q-a-chunks\n\n11/15 - Los Angeles CA, Q&A with Amber, Chris, Nate & More??\nhttps://drafthouse.com/los-angeles/event/live-q-a-chunks\n\n11/19 - Chicago IL, Q&A with Felix & E1 \nhttps://drafthouse.com/chicago/event/live-q-a-chunks\n \nSubscribe to Pendejo Time: www.patreon.com/pendejotime\nJake will be doing a midwest weekend run in November (20th-22nd) in Omaha, Emmettsburg, and Lincoln. \nSee Thomas in Brooklyn with Caleb Pitts: https://restlessnites.com/events/calomas30oct2026 \nAnd Pendejo Time live in NOLA and Philly.",
-          "publishedAt": "2026-10-20T23:26:17.000Z",
-          "audio": "https://dts.podtrac.com/redirect.mp3/feeds.soundcloud.com/stream/2422966179-chapo-trap-house-1081-bucket-bunnies-feat.mp3",
-          "duration": "01:26:17",
-          "link": "https://soundcloud.com/chapo-trap-house/1081-bucket-bunnies-feat"
         }
       ]
     },
@@ -105,7 +105,7 @@
       "id": "if-books-could-kill",
       "title": "If Books Could Kill",
       "description": "The airport bestsellers that captured our hearts and ruined our minds",
-      "image": "https://storage.buzzsprout.com/k9zro32pxohrzhs1mj4p8w1hemb2?.jpg",
+      "image": "https://storage.buzzsprout.com/7bv1mgefhi2if2z5n3sru3w26jz9?.jpg",
       "link": "https://www.patreon.com/IfBooksPod",
       "rss": "https://rss.buzzsprout.com/2040953.rss",
       "episodes": [
@@ -210,6 +210,33 @@
       "rss": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/bc7f369b-dce6-43c2-897e-ae2d0145ca12/podcast.rss",
       "episodes": [
         {
+          "id": "f1ff405dd0695df8",
+          "title": "The Problem of Neo-Feudalism ",
+          "description": "Andrew and Garrison discuss the differences between feudalism and capitalism, the idea of neo-feudalism, and why we are drawn to narratives of technofeudalism. \n  \n Sources:\n  \nhttps://www.britannica.com/topic/feudalism/\n https://prospect.org/2020/04/08/rise-of-neo-feudalism/\n \nSee omnystudio.com/listener for privacy information.",
+          "publishedAt": "2026-12-15T05:00:00.000Z",
+          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/cdfbfc4f-44b9-4b7f-abf9-b52100325152/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
+          "duration": "2329",
+          "link": "https://omny.fm/shows/it-could-happen-here/the-problem-of-neo-feudalism"
+        },
+        {
+          "id": "3fabe3d68e0f5047",
+          "title": "Our Lives with Dogs ",
+          "description": "James talks to Micki Chernyk and Kayla Fratt about living with dogs, meditating conflicts with them, and the responsibilities of bringing a dog into your life. \n https://www.kxii.com/2026/01/13/animal-shelters-see-surge-abandoned-dogs-after-christmas/  \nhttps://www.aspca.org/helping-shelters-people-pets/us-animal-shelter-statistics  \nhttps://www.bbc.co.uk/news/articles/ceqd81w9n0no  \nhttps://www.facebook.com/profile/100064454961410  \n www.fluffscouts.com \nSee omnystudio.com/listener for privacy information.",
+          "publishedAt": "2026-12-14T13:00:00.000Z",
+          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f2b95a3b-24fb-446d-bf98-b49f00dc3cc3/53b3a51b-a4c4-4f28-a821-b51d01667f57/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
+          "duration": "1661",
+          "link": "https://omny.fm/shows/natural-causes/our-lives-with-dogs"
+        },
+        {
+          "id": "2348de762c455742",
+          "title": "Trump's War on Everyone",
+          "description": "Mia and James discuss how Trump's ruthless campaign of divide and conquer against his own base lost him the election.\nSee omnystudio.com/listener for privacy information.",
+          "publishedAt": "2026-12-14T06:32:14.000Z",
+          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/974f7d19-7184-4215-b626-b520003209b2/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
+          "duration": "2787",
+          "link": "https://omny.fm/shows/it-could-happen-here/trumps-war-on-everyone"
+        },
+        {
           "id": "8ac2afe534d8f28c",
           "title": "CZM Rewind: CZM Book Club: \"Party Discipline\" by Cory Doctorow, Part One",
           "description": "Margaret reads Robert Evans a novella about the near future of tech, surveillance, and teenage rebellion.\n Original Air Date: June 8th, 2024\nSee omnystudio.com/listener for privacy information.",
@@ -271,33 +298,6 @@
           "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/0cd27997-6068-4520-8ffe-b5190132927c/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
           "duration": "1951",
           "link": "https://omny.fm/shows/it-could-happen-here/israeli-election-update"
-        },
-        {
-          "id": "d3ba14c7cdb30f5a",
-          "title": "All Cyclists Are Beautiful",
-          "description": "James talks about anti e bike attitudes among cyclists, how San Diego is criminalizing kids riding bikes, and how we keep each other safe while building a better bike community.\n  \n Sources:\n  https://cal.streetsblog.org/2026/04/16/mayor-glorias-budget-has-deep-cuts-for-safety-and-bicycle-program-for-the-san-diego-department-of-transportation  \n \nhttps://sd.streetsblog.org/2026/11/04/grace-period-ends-for-san-diego-county-e-bike-ordinance/\n \nhttps://www.sandiego.gov/police/bike-safety \n \nhttps://www.latimes.com/projects/la-county-sheriff-bike-stops-analysis/ \n \nhttps://www.sandiego.gov/sites/default/files/sdpd-ripa-presentation-220124.pdf \n \nhttps://www.sfchronicle.com/projects/2026/california-police-stops-data/ \n \nhttps://www.10news.com/news/local-news/escondido-police-officer-granted-misdemeanor-diversion-for-fatal-on-duty-crash \n \nhttps://atlantablackstar.com/wp-content/uploads/2026/07/Estate_of_Jacob_Illian_et_al_v_City_of_Escondido_et_al__casdce-26-03448__0001.0.pdf \n \nhttps://share.articulate.com/kWcK8RCkiY6fspXHcJ8J3#/ \n \nhttps://www.bicycling.com/news/a39895024/san-diego-trashes-bicycles-owned-by-homeless-residents/ \n \nhttps://www.sandiegocounty.gov/content/dam/sdc/grandjury/reports/2025-2026/shifting-gears/Shifting%20Gears%20Final.pdf \n \nhttps://www.sandiegouniontribune.com/2026/11/28/proposal-to-add-900-new-miles-of-san-diego-bike-lanes-could-set-city-up-for-years-of-neighborhood-fights/?share=adhd2igsittnouhgotsi \n \nhttps://cal.streetsblog.org/2026/09/04/30th-street-bike-lanes-in-san-diego-set-another-record-for-riders \n \nhttps://www.nytimes.com/2026/11/23/nyregion/citi-bike-price-drops-nyc.html \n  \nSee omnystudio.com/listener for privacy information.",
-          "publishedAt": "2026-12-07T13:00:00.000Z",
-          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f2b95a3b-24fb-446d-bf98-b49f00dc3cc3/c9223cde-19d9-40df-80ea-b51601791dba/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
-          "duration": "1602",
-          "link": "https://omny.fm/shows/natural-causes/all-cyclists-are-beautiful"
-        },
-        {
-          "id": "69cc17afe39b3f5b",
-          "title": "The Onion Holiday Bowl (an interview with Ben Collins)",
-          "description": "Robert sits down with Onion boss Ben Collins to discuss his ambitious plans to host a college bowl game and the trials of running an independent newspaper in 2026.\nSee omnystudio.com/listener for privacy information.",
-          "publishedAt": "2026-12-07T05:00:00.000Z",
-          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/e6869213-c47b-4eee-89a8-b5190019a14e/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
-          "duration": "1799",
-          "link": "https://omny.fm/shows/it-could-happen-here/the-onion-holiday-bowl-an-interview-with-ben-collins"
-        },
-        {
-          "id": "eb75562bc07fa176",
-          "title": "CZM Book Club: \"Eyes Don't Melt\" by Meagan Kane",
-          "description": "Margaret reads you a very Minneapolis body horror story about how to refuse a federal occupation\nSee omnystudio.com/listener for privacy information.",
-          "publishedAt": "2026-12-06T05:00:00.000Z",
-          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/3ab6e65b-03a5-4f96-9221-b5180045c974/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
-          "duration": "2080",
-          "link": "https://omny.fm/shows/it-could-happen-here/czm-book-club-eyes-dont-melt-by-meagan-kane"
         }
       ]
     },
@@ -305,7 +305,7 @@
       "id": "maintenance-phase",
       "title": "Maintenance Phase",
       "description": "Debunking the junk science behind health fads, wellness scams and nonsensical nutrition advice.",
-      "image": "https://storage.buzzsprout.com/fec61jabs16rwgkpgcrqwe7puh43?.jpg",
+      "image": "https://storage.buzzsprout.com/2ut0ai3pojfa8ck7lf2y8ite79ac?.jpg",
       "link": "http://maintenancephase.com",
       "rss": "https://rss.buzzsprout.com/1411126.rss",
       "episodes": [
@@ -510,6 +510,15 @@
       "rss": "https://feeds.simplecast.com/Fa0PP4fl",
       "episodes": [
         {
+          "id": "306db6c719545862",
+          "title": "#211 - Blake Griffin",
+          "description": "Blake Griffin returns to the pod to discuss his new show The Stepback (Prime Video), all the ways his awesome life could still go wrong according to Stav, the humiliating toe injury that kept him off the court for six months, taking on as many jobs as possible in retirement, and much more. Blake and Stav help an aspiring coach whose entire family thinks is a loser, and a former escort who's wondering if she can ask her former client with early stage Alzheimer's for money.\nWatch The Stepback with Blake Griffin on Prime Video: primevideo.com/detail/0NJEOYOBDGPM5NAAHL2UX617I5\nFollow Blake Griffin on social media:\nhttps://www.instagram.com/blakegriffin23/\nhttps://x.com/blakegriffin23\nhttps://www.tiktok.com/@blakegriffin23  \nThanks to our sponsors!!\nVisible - https://www.visible.com/ SWITCH NOW!\nTwisted Tea - https://www.twistedtea.com/locations Keep It Twisted!!\n😏 Buy the Stavvy Baby 2027 calendar! https://shop.stavvy.biz/\n☎️ Want to be a part of the show? Call 904-800-STAV and leave a voicemail to get advice!\n🎤 Watch Uncle Stav on Netflix: https://www.netflix.com/title/82055929\n‼️ Bonus episodes every week! Unlock exclusive, Patreon-only episodes at https://www.patreon.com/stavvysworld\n🎟️ See Stavvy live!! https://stavvy.biz/ for tickets\n \nHosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+          "publishedAt": "2026-12-14T11:00:00.000Z",
+          "audio": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/65e3ad97-fa67-4afc-a458-4f704cb713fa/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=65e3ad97-fa67-4afc-a458-4f704cb713fa&feed=Fa0PP4fl",
+          "duration": "02:00:22",
+          "link": "https://siriusxm.com"
+        },
+        {
           "id": "200b27dcbfe2cc3a",
           "title": "Bonus #210 - McDade's Maniacs Vol. 16 w/ Alon Elian [PATREON PREVIEW]",
           "description": "Patreon preview. Unlock full episode at patreon.com/stavvysworld\nJP McDade proves there's crazy, and then there's just downright insane, by tapping Alon Elian in the newest installment of McDade's Maniacs. Alon, JP and Stav discuss the degradation of broadcast television, the imminent degradation of podcasting, the 24 year anniversary of Gangs of New York, missing his dad's funeral due to travel logistics, how most therapists are coasting, cowards who aren't brave enough to be irredeemable scumbags, and much more. The boys help callers including a guy who wants to apologize to his friend after making a fat joke about his wife while gaming, and a woman who's wondering if being on oxygen support is a dealbreaker for top.\nFollow Alon Elian on social media:\nhttps://www.alonelian.com/\nhttps://www.instagram.com/alon_elian/\nhttps://www.tiktok.com/@alon_elian  \nhttps://twitter.com/alon_elian\nFollow JP McDade on social media:\nhttps://twitter.com/jp_mcdade\nhttps://www.instagram.com/mcdadebaby\n😏 Buy the Stavvy Baby 2027 calendar! https://shop.stavvy.biz/\n☎️ Want to be a part of the show? Call 904-800-STAV and leave a voicemail to get advice!\n🎤 Watch Uncle Stav on Netflix: https://www.netflix.com/title/82055929\n‼️ Bonus episodes every week! Unlock exclusive, Patreon-only episodes at https://www.patreon.com/stavvysworld\n🎟️ See Stavvy live!! https://stavvy.biz/ for tickets\n \nHosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
@@ -588,15 +597,6 @@
           "publishedAt": "2026-11-12T11:00:00.000Z",
           "audio": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/47b98b74-cbc5-422c-a29a-922fa27752e9/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=47b98b74-cbc5-422c-a29a-922fa27752e9&feed=Fa0PP4fl",
           "duration": "00:12:02",
-          "link": "https://siriusxm.com"
-        },
-        {
-          "id": "9c36256f1bd3f30f",
-          "title": "#206 - Maury Povich",
-          "description": "The great Maury Povich joins the pod to discuss his podcast On Par, Stav's dream of taking up the mantle of \"You are not the father,\" his marriage to Connie Chung, playing guitar to pick up girls in college, pledging for a frat, his long legendary career, nerding out over the history of comedy, and much more. Maury and Stav help callers including a woman who's wondering if she should tell her three dads that she knows who her biological father is, and a man who really doesn't want to pay money to see his sister-in-law's silk dancing class recital.\nCheck out Maury Povich's podcast On Par:\nApple: https://podcasts.apple.com/us/podcast/on-par-with-maury-povich/id1803175670\nSpotify: https://open.spotify.com/show/6Mnb1Ji4WvVIPdcQk43qyX\nhttps://www.youtube.com/@onparpod  \nhttps://www.instagram.com/onparpod\nhttps://www.tiktok.com/@onparpod  \nThanks to our sponsors!!\nChubbies: www.chubbiesshorts.com / code STAVVY\nVisible - https://www.visible.com/ SWITCH NOW!\n😏 Buy the Stavvy Baby 2027 calendar! https://shop.stavvy.biz/\n☎️ Want to be a part of the show? Call 904-800-STAV and leave a voicemail to get advice!\n🎤 Watch Uncle Stav on Netflix: https://www.netflix.com/title/82055929\n‼️ Bonus episodes every week! Unlock exclusive, Patreon-only episodes at https://www.patreon.com/stavvysworld\n🎟️ See Stavvy live!! https://stavvy.biz/ for tickets\n \nHosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-          "publishedAt": "2026-11-09T11:00:00.000Z",
-          "audio": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/6003a30b-5b3c-452c-8c48-e0e4acd0a34b/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=6003a30b-5b3c-452c-8c48-e0e4acd0a34b&feed=Fa0PP4fl",
-          "duration": "01:31:53",
           "link": "https://siriusxm.com"
         }
       ]
