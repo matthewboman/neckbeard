@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:43:51.552Z",
+  "updatedAt": "2026-12-16T19:54:19.077Z",
   "podcasts": [
     {
       "id": "chapo-trap-house",
@@ -210,6 +210,15 @@
       "rss": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/bc7f369b-dce6-43c2-897e-ae2d0145ca12/podcast.rss",
       "episodes": [
         {
+          "id": "2f2858c538a0b8a5",
+          "title": " Los Angeles Has No Plan to Support Unhoused People During Super El Niño",
+          "description": "Journalist and community organizer Rosalind Jones examines how Los Angeles government’s structural and institutional failures are leaving unhoused people vulnerable to what could be the region’s most intense El Niño year in history, and how mutual aid groups plan to fill the gaps created by the City and County’s shortcomings. \n Sources:\n  \nhttps://oceanservice.noaa.gov/facts/kelvin-waves.html\n\n https://www.independent.com/2026/10/15/uc-santa-barbara-faculty-weigh-in-on-2026-super-el-nino/ \n https://elnino.lacity.gov/#resources\n https://file.lacounty.gov/SDSInter/lac/1218306_LACARTElNinoFAQ.pdf \n https://www.lahsa.org/news?article=1057-lahsa-s-life-saving-winter-shelter-program-now-open-for-2025-26-season\n https://homeless.lacounty.gov/news/2026-2027-winter-shelter-program/ \n “We Live in Public: Encampments As Resistance and Revolutionary Care in Los Angeles”\n https://www.theguardian.com/us-news/2026/mar/10/la-county-homeless-deaths-report\n https://www.instagram.com/p/Dew83yUHW1i/?jplx=MXI1cnVoZDgyeW1idA== \n https://cangress.org/\n\n https://palmsunhousedmutualaid.org/\n https://www.instagram.com/solidarityprojects/\n \nSee omnystudio.com/listener for privacy information.",
+          "publishedAt": "2026-12-16T05:00:00.000Z",
+          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/91cce853-20d9-4d96-9186-b52200366f7c/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
+          "duration": "3365",
+          "link": "https://omny.fm/shows/it-could-happen-here/los-angeles-has-no-plan-to-support-unhoused-people-during-super-el-ni-o"
+        },
+        {
           "id": "f1ff405dd0695df8",
           "title": "The Problem of Neo-Feudalism ",
           "description": "Andrew and Garrison discuss the differences between feudalism and capitalism, the idea of neo-feudalism, and why we are drawn to narratives of technofeudalism. \n  \n Sources:\n  \nhttps://www.britannica.com/topic/feudalism/\n https://prospect.org/2020/04/08/rise-of-neo-feudalism/\n \nSee omnystudio.com/listener for privacy information.",
@@ -289,15 +298,6 @@
           "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f2b95a3b-24fb-446d-bf98-b49f00dc3cc3/dfd632fb-9627-44bb-8748-b51a0161bae4/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
           "duration": "771",
           "link": "https://omny.fm/shows/natural-causes/the-coalition-that-sold-the-planet"
-        },
-        {
-          "id": "6f0b1f9895965794",
-          "title": "Israeli Election Update",
-          "description": "In this episode Dana El Kurd & James Stout talk through the results and latest news on the Israeli elections. They will break down the possible pathways to any part forming a coalition government, and what the elections say about Israel’s character.\n Sources:\n  \nHow Netanyahu's bloc gained 83,000 votes but lost 11 Knesset seats, Ynet\n Arab parties back Eisenkot: What's the latest?, Al Jazeera, 2 Nov 2026\n Joint List formally recommends Eisenkot, Middle East Monitor, 5 Nov 2026\n Herzog taps Eisenkot to form coalition, Times of Israel\n Arab lawmakers sign October 7 inquiry bill, i24NEWS\n Netanyahu, Eisenkot parties end talks without deal, AFP/Al-Monitor, 22 Nov 2026\n Bennett issues ultimatums to Netanyahu and Eisenkot, i24NEWS\n Netanyahu offers Eisenkot first turn as PM, Times of Israel\n Israel unity government talks stall: What happens now?, Al Jazeera, 28 Nov 2026\n Ra'am, UTJ and a Joint List safety net: Abbas's vision, Jerusalem Post\n \nSee omnystudio.com/listener for privacy information.",
-          "publishedAt": "2026-12-08T05:00:00.000Z",
-          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/0cd27997-6068-4520-8ffe-b5190132927c/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
-          "duration": "1951",
-          "link": "https://omny.fm/shows/it-could-happen-here/israeli-election-update"
         }
       ]
     },
