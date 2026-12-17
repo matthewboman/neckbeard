@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:54:19.077Z",
+  "updatedAt": "2026-12-17T16:30:10.297Z",
   "podcasts": [
     {
       "id": "chapo-trap-house",
@@ -110,11 +110,20 @@
       "rss": "https://rss.buzzsprout.com/2040953.rss",
       "episodes": [
         {
+          "id": "1846296acc92d76b",
+          "title": "Malcolm Gladwell's \"The American Way of Killing\" Part 2: Cops",
+          "description": "After solving the issue of gun control in the first half of his book, Malcolm Gladwell turns to an even bigger problem: America's lack of police officers. \nWhere to find us: \n\nOur Patreon\nOur merch!\nPeter's newsletter\nPeter's other podcast, 5-4\nMike's other podcast, Maintenance Phase\n\nSources:\n\nPolice Union Contracts\nShoot Someone In a Major U.S. City, and Odds Are You’ll Get Away With It\n5 Things to Know About Cities’ Failure to Arrest Shooters\nLife-Threatening Violence is Primarily A Crime Problem\nTrends in homicide\nA Warning to Journalists About Elite Academia\nPolice Departments in Large Cities, 1990-2000\nFactors Related to Police Staffing \nHow Police Compare in Different Democracies\nGood and Bad Ways to Address Police Violence\nAdding More Police Is Unlikely to Reduce Crime: A Meta-Analysis\nWhen the Denominator Makes a Difference\nDomestic Relationships and Violent Crimes 2020-2024\nHomicide clearance in Western Europe\nIncrease in Police Staffing\n\nThanks to Mindseye for our theme song!\nSupport us on Patreon: https://www.patreon.com/IfBooksPod",
+          "publishedAt": "2026-12-17T10:00:00.000Z",
+          "audio": "https://www.buzzsprout.com/2040953/episodes/20287245-malcolm-gladwell-s-the-american-way-of-killing-part-2-cops.mp3",
+          "duration": "4621",
+          "link": ""
+        },
+        {
           "id": "69cb03140b66dcdb",
-          "title": "Malcolm Gladwell's \"The American Way of Killing\"",
+          "title": "Malcolm Gladwell's \"The American Way of Killing\" Part 1: Guns",
           "description": "The King of Cocktail Party Contrarianism takes on America's epidemic of gun violence and finds that it's not really about guns. It's about a problem so deep and fundamental that he can't possibly tell you what it is. \nWhere to find us: \n\nOur Patreon\nOur merch!\nPeter's newsletter\nPeter's other podcast, 5-4\nMike's other podcast, Maintenance Phase\n\nSources:\n\nMalcolm Gladwell’s Invented Facts Make Good Stories\nCase Fatality Rates Do Not Tell the Whole Story\nWounding Patterns Based on Firearm Type in Civilian Public Mass Shootings \nTrends in police-reported crime in Canada and the United States\nEuropean Sourcebook of Crime and Criminal Justice Statistics\nEuropean Survey of Crime and Safety \nAssault Weapons and Accessories in America\nThat Assault Weapon Ban? It Really Did Work\nThe gun that divides a nation\nWhy Don’t We Know How Many People Are Shot Each Year in America?\nUnrelenting violence: an analysis of 6,322 gunshot wound patients at a Level I trauma center\nAn Open Letter to Malcolm Gladwell\nRestricting Large Capacity Magazines\nThe Effect of Large-Capacity Magazine Bans on High-Fatality Mass Shootings\n2nd Amendment Passed to Protect Slavery? No!\nTowards a National Definition and Database for Nonfatal Shooting Incidents\nThe Lethality of Criminal Assault 1960-1999\nAn analysis of 11,294 gunshot wounds\nLife-Threatening Violence is Primarily A Crime Problem\nTrends in homicide\nHow the NRA Rewrote the Second Amendment\nFatality and Severity of Firearm Injuries in a Denver Trauma Center\nViolent Death Rates: The US Compared with Other High-income OECD Countries, 2010\nPatterns in Location of Death From Firearm Injury in the US\n\nThanks to Mindseye for our theme song!\n\n\nSupport us on Patreon: https://www.patreon.com/IfBooksPod",
           "publishedAt": "2026-12-09T10:00:00.000Z",
-          "audio": "https://www.buzzsprout.com/2040953/episodes/20245445-malcolm-gladwell-s-the-american-way-of-killing.mp3",
+          "audio": "https://www.buzzsprout.com/2040953/episodes/20245445-malcolm-gladwell-s-the-american-way-of-killing-part-1-guns.mp3",
           "duration": "4697",
           "link": ""
         },
@@ -189,15 +198,6 @@
           "audio": "https://www.buzzsprout.com/2040953/episodes/19100483-grit.mp3",
           "duration": "4742",
           "link": ""
-        },
-        {
-          "id": "399076a157b4216e",
-          "title": "CROSSOVER EVENT: Tim Ferriss’s \"The 4-Hour Body\"",
-          "description": "Peter went on Mike's other show, Maintenance Phase, to revisit a biohacking diet book for the boys.\nWhere to find us: \n\nOur Patreon\nOur merch!\nPeter's newsletter\nPeter's other podcast, 5-4\nMike's other podcast, Maintenance Phase\n\nSources:\n\nThe 4-Hour Body\nDoes Glycemic Index Matter for Weight Loss? An Examination of the Evidence \nNew! Improved! Shape Up Your Life! \nThe 4-Hour Body: The Real App You Are Working On Is An App Called Yourself\n\nThanks to Mindseye for our theme song!\nSupport us on Patreon: https://www.patreon.com/IfBooksPod",
-          "publishedAt": "2026-04-16T09:00:00.000Z",
-          "audio": "https://www.buzzsprout.com/2040953/episodes/19023886-crossover-event-tim-ferriss-s-the-4-hour-body.mp3",
-          "duration": "4098",
-          "link": ""
         }
       ]
     },
@@ -209,6 +209,15 @@
       "link": "https://www.iheart.com/podcast/1119-it-could-happen-here-30717896/",
       "rss": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/bc7f369b-dce6-43c2-897e-ae2d0145ca12/podcast.rss",
       "episodes": [
+        {
+          "id": "a360cea12187ab42",
+          "title": "Rebuilding Puerto Rico’s Grid with Solar Power",
+          "description": "Carlos talks with Arturo Massol Deyá, director of grassroots environmental group Casa\n Pueblo, about Puerto Rico’s failing electrical grid and the movement towards distributed\n renewable energy.\n  \n Donate to Baby Blues Connection! https://tinyurl.com/CZMDonateBBC\n  \n Sources:\n  \nhttps://censo.estadisticas.pr/node/561\n https://www.elnuevodia.com/english/news/story/new-record-energy-rate-in-puerto-rico-18-increase-brings-the-cost-of-a-kilowatt-hour-to-3386-cents/\n https://www.eia.gov/electricity/monthly/epmtable_grapher.php?t=epmt_5_6_a___\n https://data.census.gov/profile/Puerto_Rico?g=040XX00US72\n https://www.eia.gov/todayinenergy/detail.php?id=67926\n https://www.elnuevodia.com/noticias/locales/notas/afectado-el-sistema-de-transmision-y-distribucion-de-la-aee/\n https://data.census.gov/profile/Maine?g=040XX00US23\n https://data.census.gov/profile/Hawaii?g=040XX00US15\n https://data.census.gov/profile/California?g=040XX00US06\n https://www.eia.gov/electricity/monthly/epmtable_grapher.php?t=epmt_5_6_a\n https://decep.uprrp.edu/wp-content/uploads/2026/10/nota-CED-costo-energetico-PR-vs-EEUU.pdf\n https://www.9millones.com/en/story/health-bills-blocked-fiscal-control-board\n https://www.9millones.com/en/story/los-medicos-que-no-regresan-cual-es-la-responsabilidad-de-la-junta-de-control-fiscal\n https://phenomenalworld.org/analysis/control-board-colonialism/\n https://casapueblo.org/\n https://casapueblo.org/laboratorio-comunitario-para-la-transicion-energetica/\n https://dts.poderjudicial.pr/ts/2026/2026tspr118.pdf\n https://www.elvocero.com/gobierno/gobernadora-acudir-al-tribunal-federal-para-solicitar-la-cancelaci-n-del-contrato-de-new-fortress/articleac8b2113-27c2-45c0-8397-60a76e1e1692.html\n https://www.elvocero.com/gobierno/agencias/video-luma-reclama-1-200-millones-para-operar-durante-la-transici-n/article7beb4d3f-7e93-46b1-a27d-566766b9f1e1.html\n https://energia.pr.gov/wp-content/uploads/sites/7/2025/03/17-2019-3.pdf\n https://grupocne.org/2026/12/08/what-did-the-puerto-rico-supreme-court-decide-about-luma/#TOC\n https://grupocne.org/2026/03/24/prepa-title-iii-threading-the-needle/\n https://grupocne.org/2021/10/20/the-short-memory-of-the-masters-of-disaster/\n \nSee omnystudio.com/listener for privacy information.",
+          "publishedAt": "2026-12-17T05:00:00.000Z",
+          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/c51ad948-098e-4d1d-b130-b523003e7ac4/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
+          "duration": "2243",
+          "link": "https://omny.fm/shows/it-could-happen-here/rebuilding-puerto-rico-s-grid-with-solar-power"
+        },
         {
           "id": "2f2858c538a0b8a5",
           "title": " Los Angeles Has No Plan to Support Unhoused People During Super El Niño",
@@ -289,15 +298,6 @@
           "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/7c4fb424-208a-4b81-b224-b51b001816b6/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
           "duration": "3923",
           "link": "https://omny.fm/shows/it-could-happen-here/the-shield-of-the-americas-isn-t-protecting-anybody"
-        },
-        {
-          "id": "530cb874733ca82c",
-          "title": "The Coalition that Sold the Planet",
-          "description": "James talks about the three pillars of the coallition that supported BAAJA, and the disastarous consequences of lining up behind the oil and gas industry. https://www.lawyersgunsmoneyblog.com/2026/12/more-on-baaja, https://www.congress.gov/bill/119th-congress/house-bill/2317/text#id47e8a594a1ee4c4eb613d849db4e3e7b\nSee omnystudio.com/listener for privacy information.",
-          "publishedAt": "2026-12-08T22:30:00.000Z",
-          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f2b95a3b-24fb-446d-bf98-b49f00dc3cc3/dfd632fb-9627-44bb-8748-b51a0161bae4/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
-          "duration": "771",
-          "link": "https://omny.fm/shows/natural-causes/the-coalition-that-sold-the-planet"
         }
       ]
     },
@@ -510,6 +510,15 @@
       "rss": "https://feeds.simplecast.com/Fa0PP4fl",
       "episodes": [
         {
+          "id": "cb253f7f13a12379",
+          "title": "Bonus #211 - Stav Check w/ Ben, David and Griffin [PATREON PREVIEW]",
+          "description": "Patreon preview. Unlock full episode at https://www.patreon.com/stavvysworld\nThe Blank Check boys — David Sims, Griffin Newman and producer extraordinaire Ben Hosley — return to the pod to discuss Sylvester Stallone's anti-war turn, Stav’s dream of starring in a TWINS remake with Michael B. Jordan, the possibility that everyone will have a podcast in the future, pros and cons of British Christmas, seeing Star Wars on psychedelics, and much more. David, Griffin, Ben and Stav help callers including a caller whose husband's friends are into lame activities like Medieval Times, and a woman who's mortified after peeing orange in the water at her boyfriend's friend's pool party while on UTI meds.\nCheck out David Sims and Griffin Newman’s podcast Blank Check: https://www.blankcheckpod.com/\nFollow Black Check on social media:\nhttps://www.instagram.com/blankcheckpod/\nhttps://www.youtube.com/@blankcheckpod\nhttps://x.com/blankcheckpod\nFollow David Sims on social media:\nhttps://x.com/davidlsims\nhttps://letterboxd.com/davidlsims/\nFollow Griffin Newman on social media:\nhttps://www.instagram.com/grifflightning/\nhttps://x.com/GriffLightning\nhttps://letterboxd.com/grifflightning/\n😏 Buy the Stavvy Baby 2027 calendar! https://shop.stavvy.biz/\n☎️ Want to be a part of the show? Call 904-800-STAV and leave a voicemail to get advice!\n🎤 Watch Uncle Stav on Netflix: https://www.netflix.com/title/82055929\n‼️ Bonus episodes every week! Unlock exclusive, Patreon-only episodes at https://www.patreon.com/stavvysworld\n🎟️ See Stavvy live!! https://stavvy.biz/ for tickets\n \nHosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+          "publishedAt": "2026-12-17T11:00:00.000Z",
+          "audio": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/0fdc187b-c586-4380-bf34-d0f9f2f2bac3/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=0fdc187b-c586-4380-bf34-d0f9f2f2bac3&feed=Fa0PP4fl",
+          "duration": "00:07:15",
+          "link": "https://siriusxm.com"
+        },
+        {
           "id": "306db6c719545862",
           "title": "#211 - Blake Griffin",
           "description": "Blake Griffin returns to the pod to discuss his new show The Stepback, all the ways his awesome life could still go wrong according to Stav, the humiliating toe injury that kept him off the court for six months, taking on as many jobs as possible in retirement, and much more. Blake and Stav help an aspiring coach whose entire family thinks is a loser, and a former escort who's wondering if she can ask her former client with early stage Alzheimer's for money.\nWatch The Stepback with Blake Griffin: https://www.youtube.com/@stepbackwithblakegriffin\nFollow Blake Griffin on social media:\nhttps://www.instagram.com/blakegriffin23/\nhttps://x.com/blakegriffin23\nhttps://www.tiktok.com/@blakegriffin23  \nThanks to our sponsors!!\nVisible - https://www.visible.com/ SWITCH NOW!\nTwisted Tea - https://www.twistedtea.com/locations Keep It Twisted!!\n😏 Buy the Stavvy Baby 2027 calendar! https://shop.stavvy.biz/\n☎️ Want to be a part of the show? Call 904-800-STAV and leave a voicemail to get advice!\n🎤 Watch Uncle Stav on Netflix: https://www.netflix.com/title/82055929\n‼️ Bonus episodes every week! Unlock exclusive, Patreon-only episodes at https://www.patreon.com/stavvysworld\n🎟️ See Stavvy live!! https://stavvy.biz/ for tickets\n \nHosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
@@ -588,15 +597,6 @@
           "publishedAt": "2026-11-16T11:00:00.000Z",
           "audio": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/3f10a227-7445-47fb-971c-92d74dd75554/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=3f10a227-7445-47fb-971c-92d74dd75554&feed=Fa0PP4fl",
           "duration": "01:55:51",
-          "link": "https://siriusxm.com"
-        },
-        {
-          "id": "ec7a16b3a55906a7",
-          "title": "Bonus #206 - Max Wittert [PATREON PREVIEW]",
-          "description": "Patreon preview. Unlock full episode at https://www.patreon.com/stavvysworld\nMax Wittert joins the pod to discuss stealing mothers, The Giver, having a distant ancestor with a short Wikipedia page, types of gay guys vs. types of Pokemon, dads and veganism, pop divas, pants that unbutton into shorts, and much more. Max and Stav help callers including a woman who's wondering if she should drop her hobby of degrading a guy with a humiliation online now that she is in a relationship, and a social worker in a toxic situationship with a condescending venture capitalist.\nFollow Max Wittert:\nhttps://www.maxwittert.com/\nhttps://www.instagram.com/maxwittert\nhttps://x.com/waxmittert\nhttps://bsky.app/profile/waxmittert.bsky.social\nhttps://www.tiktok.com/@waxmittert  \n😏 Buy the Stavvy Baby 2027 calendar! https://shop.stavvy.biz/\n☎️ Want to be a part of the show? Call 904-800-STAV and leave a voicemail to get advice!\n🎤 Watch Uncle Stav on Netflix: https://www.netflix.com/title/82055929\n‼️ Bonus episodes every week! Unlock exclusive, Patreon-only episodes at https://www.patreon.com/stavvysworld\n🎟️ See Stavvy live!! https://stavvy.biz/ for tickets\n \nHosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-          "publishedAt": "2026-11-12T11:00:00.000Z",
-          "audio": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/47b98b74-cbc5-422c-a29a-922fa27752e9/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=47b98b74-cbc5-422c-a29a-922fa27752e9&feed=Fa0PP4fl",
-          "duration": "00:12:02",
           "link": "https://siriusxm.com"
         }
       ]
