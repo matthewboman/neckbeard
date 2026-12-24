@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:13:35.791Z",
+  "updatedAt": "2026-12-24T17:14:03.109Z",
   "podcasts": [
     {
       "id": "chapo-trap-house",
@@ -210,6 +210,15 @@
       "rss": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/bc7f369b-dce6-43c2-897e-ae2d0145ca12/podcast.rss",
       "episodes": [
         {
+          "id": "928f31783c0344ee",
+          "title": "CZM Rewind: Why Fascists Have Adopted A Suicidal Penguin as a Mascot",
+          "description": "Garrison explains why the online right are memeing about a penguin who fled its colony to march to its own death, and how this deranged penguin reflects fascism as a suicidal state.\n Original air date: 02.08.2026\n Join CZM in raising funds for Baby Blues Connection this holiday season and help ensure no parent navigates parenthood alone. Read more about BBC and donate in the link below 💙\n tinyurl.com/CZMDonateBBC\n  \n Sources:\n Paul Virilio, “The Suicidal State,” in J. DerDerian, ed. The Virilio Reader\n https://files.libcom.org/files/A%20Thousand%20Plateaus.pdf \n https://contactos.tome.press/welcome-to-the-suicidal-state/ \n https://jacobin.com/2024/10/death-drive-trump-freud-liberalism \n https://www.foxnews.com/opinion/trumps-penguin-breaks-internet-sends-left-frenzy\n https://knowyourmeme.com/memes/penguin-walking-toward-mountain-nihilist-penguin\n https://trending.knowyourmeme.com/editorials/guides/what-is-the-nihilist-penguin-meme-why-a-video-of-a-penguin-walking-toward-a-mountain-from-a-werner-herzog-film-is-going-viral-explained \n https://x.com/DOWResponse/status/2014869279850496358 \n https://x.com/HHSGov/status/2014772131242877320?s=20 \n https://x.com/policylaila/status/2015359679279337808 \n https://x.com/WhiteHouse/status/2015068422980182214 \n https://x.com/RepMikeCollins/status/1954555969515450790 \nSee omnystudio.com/listener for privacy information.",
+          "publishedAt": "2026-12-24T05:00:00.000Z",
+          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/adb98d4b-a0ef-422c-a1c8-b5250002c0f9/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
+          "duration": "1867",
+          "link": "https://omny.fm/shows/it-could-happen-here/czm-rewind-why-fascists-have-adopted-a-suicidal-penguin-as-a-mascot"
+        },
+        {
           "id": "888d50cdb86e1e21",
           "title": "The Democrats Won. Now What?",
           "description": "Garrison talks about non-reformist reforms, the PRO act, and why we must organize to pressure democrats to deliver on the economic populist policies that won them the election. \n  \n Baby Blues Connection\n Donation Link: https://tinyurl.com/CZMDonateBBC \n Website: https://www.babybluesconnection.org/ \n  \n Sources:\nhttps://aflcio.org/pro-act https://aflcio.org/how-pro-act-will-help-employees-advocate-improvements-work \n https://www.help.senate.gov/imo/media/doc/PRO%20Act%20Fact%20Sheet%202021%20-%20FINAL.pdf \n https://jacobin.com/2021/07/andre-gorz-non-reformist-reforms-revolution-political-theory\n https://jacobin.com/2026/11/midterms-democrats-left-populism-strategy\n https://x.com/4TaxFairness/status/2122457438519759167?a=jUNkNd4o34_mJLsELdA&s=20\nhttps://x.com/jamestalarico/status/2021756927286632452?a=Ssio6zCWvlFHi4rEo_8&s=20\nhttps://jamestalarico.substack.com/p/we-need-a-new-american-dream\n https://www.youtube.com/watch?v=cK8wzjBpEoQ\nhttps://x.com/ravi_mangla/status/2118186067392368956?a=ofSy_hz6GSPMqFjxaas&s=20\n https://x.com/HouseJudiciary/status/2118402523547525623?a=QsVWfxz-3MgdvETIeno&s=20\nhttps://x.com/wellstonism/status/2117828584467316929\n https://x.com/BernieSanders/status/2118750436060537325?a=Bgzkll01fNaVDzlOstI&s=20\n https://x.com/SenSanders/status/2119514800887628031?a=9Kbk3mCBVj9tnNwTlns&s=20 \n https://www.wsj.com/politics/policy/stephen-miller-trump-chief-of-staff-b178cf1f\n https://x.com/Acyn/status/2127835141859143911\n https://x.com/michaeljknowles/status/2128969600293351820?a=TDGniVHOs6qxbDAga50&s=20\n https://archive.ph/6LSsv#selection-887.0-895.167\n https://www.youtube.com/watch?v=d1S6WroR9PY\nhttps://www.youtube.com/watch?v=bVw75csjBZU\nSee omnystudio.com/listener for privacy information.",
@@ -289,15 +298,6 @@
           "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/91cce853-20d9-4d96-9186-b52200366f7c/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
           "duration": "3365",
           "link": "https://omny.fm/shows/it-could-happen-here/los-angeles-has-no-plan-to-support-unhoused-people-during-super-el-ni-o"
-        },
-        {
-          "id": "f1ff405dd0695df8",
-          "title": "The Problem of Neo-Feudalism ",
-          "description": "Andrew and Garrison discuss the differences between feudalism and capitalism, the idea of neo-feudalism, and why we are drawn to narratives of technofeudalism. \n  \n Sources:\n  \nhttps://www.britannica.com/topic/feudalism/\n https://prospect.org/2020/04/08/rise-of-neo-feudalism/\n \nSee omnystudio.com/listener for privacy information.",
-          "publishedAt": "2026-12-15T05:00:00.000Z",
-          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/cdfbfc4f-44b9-4b7f-abf9-b52100325152/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
-          "duration": "2329",
-          "link": "https://omny.fm/shows/it-could-happen-here/the-problem-of-neo-feudalism"
         }
       ]
     },
@@ -510,6 +510,15 @@
       "rss": "https://feeds.simplecast.com/Fa0PP4fl",
       "episodes": [
         {
+          "id": "1f11ab29dc3c703f",
+          "title": "Bonus #212 - Merry Cheeksmas Vol. 2 w/ Jack Bensinger [PATREON PREVIEW]",
+          "description": "Patreon preview. Unlock full episode at https://www.patreon.com/stavvysworld\nStavvy Baby Enterprises consigliere and spiritual shaman Mr. Cheeks returns to the pod with Jack Bensinger to transport the crew once again to the mysterious realm of the Cheeks Zone for the second bi-annual Cheeksmas episode to break down the denominations of Cheeksmas, the pain of being in the Cheeks Zone, Jack's socks existing in the Cheeks Zone, how boners work in this dimensions,  Mr. Cheeks's haunted dresser, complex questions from the Patreon members that can only be answered in the Cheeks Zone, and hella ass more. The Cheeksman, Jack, and Stav help callers including a woman who's wondering if she can ask her sister about a lava lamp that was promised but never gifted to her one Christmas ago, and a man who's wondering if he can ask his wife to be a full-time stay-at-home dad.\nCheck out Mr. Cheeks's beautiful creative direction at stavvy.biz and Stav's accounts\nFollow Jack Bensinger on social media:\nhttps://www.jackbensinger.com/\nhttps://www.instagram.com/jackbensinger\nhttps://www.youtube.com/c/jackbensinger\nhttps://twitter.com/JackBensinger\nhttps://www.tiktok.com/@jackbensinger    \n😏 Buy the Stavvy Baby 2027 calendar! https://shop.stavvy.biz/\n☎️ Want to be a part of the show? Call 904-800-STAV and leave a voicemail to get advice!\n🎤 Watch Uncle Stav on Netflix: https://www.netflix.com/title/82055929\n‼️ Bonus episodes every week! Unlock exclusive, Patreon-only episodes at https://www.patreon.com/stavvysworld\n🎟️ See Stavvy live!! https://stavvy.biz/ for tickets\n \nHosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+          "publishedAt": "2026-12-24T11:00:00.000Z",
+          "audio": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/b411d724-20ad-45bc-bd82-81c48bce26b5/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=b411d724-20ad-45bc-bd82-81c48bce26b5&feed=Fa0PP4fl",
+          "duration": "00:06:02",
+          "link": "https://siriusxm.com"
+        },
+        {
           "id": "16f47a80204ee583",
           "title": "#212 - Oops All Santas! Christmas Special Vol. 2 w/ Zach Cherry and Doughboys",
           "description": "It's that magical time of year again. Zach Cherry and Doughboys pod hosts Mike Mitchell and Nick Wiger join the podcast for the second annual Oops All Santas! Christmas special. The boys discuss Jon Gabrus skipping this year's special for divorced adventures, the lore of Krampus, what happens between Santa and mommy, whether holiday ham is good or trash, and much more. Stav, Zach, Mitch and Wiger help callers including including a man who's wondering if you should tell your kids that Santa isn't real, and a balding man who's wondering if he should finally shave his head for the holidays.\nFollow Zach Cherry:\nhttps://www.zachcherry.com/\nFollow Mike Mitchell:\nhttps://x.com/bdayboysmitch\nhttps://www.instagram.com/mynamesmitch\nCheck out Doughboys podcast:\nhttps://www.patreon.com/doughboys\nhttps://www.youtube.com/@DoughboysPodcast  \nhttps://www.instagram.com/doughboyspodcast\nThanks to our sponsors!!\nVisible - https://www.visible.com/ SWITCH NOW!\nTwisted Tea - https://www.twistedtea.com/locations Keep It Twisted!!\n😏 Buy the Stavvy Baby 2027 calendar! https://shop.stavvy.biz/\n☎️ Want to be a part of the show? Call 904-800-STAV and leave a voicemail to get advice!\n🎤 Watch Uncle Stav on Netflix: https://www.netflix.com/title/82055929\n‼️ Bonus episodes every week! Unlock exclusive, Patreon-only episodes at https://www.patreon.com/stavvysworld\n🎟️ See Stavvy live!! https://stavvy.biz/ for tickets\n \nHosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
@@ -588,15 +597,6 @@
           "publishedAt": "2026-11-23T11:00:00.000Z",
           "audio": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/40de7631-83e4-408a-bf6e-7ab4b5196c79/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=40de7631-83e4-408a-bf6e-7ab4b5196c79&feed=Fa0PP4fl",
           "duration": "02:02:08",
-          "link": "https://siriusxm.com"
-        },
-        {
-          "id": "eeea54981d12b3b8",
-          "title": "Bonus #207 - Django Gold and JP McDade [PATREON PREVIEW]",
-          "description": "Patreon preview. Unlock full episode at https://www.patreon.com/stavvysworld\nDjango Gold and JP McDade return to the pod to discuss rabid demand for fresh podcast content, the ongoing construction in the studio, tour life, Django touring with Steve-O, what post-video culture could look like, JP pulling a Rear Window when he was injured, Django's sad future as a solo traveler, and much more. Django, JP and Stav help callers including a man who wants to let his girlfriend know that he'll get her breast implants if she wants, and a woman who fears the guy she's dating has a micro-piece after having an unfortunate encounter with one in the past.\nFollow Django Gold on social media:\nhttps://www.instagram.com/djangoindustries/\nhttps://twitter.com/django\nhttps://www.tiktok.com/@djangoindustries  \nhttps://www.youtube.com/@djangoindustries\nFollow JP McDade on social media:\nhttps://twitter.com/jp_mcdade\nhttps://www.instagram.com/mcdadebaby\n😏 Buy the Stavvy Baby 2027 calendar! https://shop.stavvy.biz/\n☎️ Want to be a part of the show? Call 904-800-STAV and leave a voicemail to get advice!\n🎤 Watch Uncle Stav on Netflix: https://www.netflix.com/title/82055929\n‼️ Bonus episodes every week! Unlock exclusive, Patreon-only episodes at https://www.patreon.com/stavvysworld\n🎟️ See Stavvy live!! https://stavvy.biz/ for tickets\n \nHosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-          "publishedAt": "2026-11-19T11:00:00.000Z",
-          "audio": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/15a3907e-1113-4ce8-a517-08a52addc33d/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=15a3907e-1113-4ce8-a517-08a52addc33d&feed=Fa0PP4fl",
-          "duration": "00:10:27",
           "link": "https://siriusxm.com"
         }
       ]
