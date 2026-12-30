@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:56:26.625Z",
+  "updatedAt": "2026-12-30T21:36:27.776Z",
   "podcasts": [
     {
       "id": "chapo-trap-house",
@@ -210,6 +210,15 @@
       "rss": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/bc7f369b-dce6-43c2-897e-ae2d0145ca12/podcast.rss",
       "episodes": [
         {
+          "id": "fb7d83ec3576fa79",
+          "title": "CZM Rewind: The Age of Extremophiles",
+          "description": "After a shooting at the White House Correspondents Dinner, Robert takes a look at the current political environment to explain why previously normal people keep taking extreme action with ever-growing frequency.\n Join CZM in raising funds for Baby Blues Connection this holiday season and help ensure no parent navigates parenthood alone. Read more about BBC and donate in the link below 💙\n tinyurl.com/CZMDonateBBC\nSee omnystudio.com/listener for privacy information.",
+          "publishedAt": "2026-12-30T05:00:00.000Z",
+          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/826ae0b3-4f0f-4ec7-a861-b520010e9576/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
+          "duration": "2243",
+          "link": "https://omny.fm/shows/it-could-happen-here/czm-rewind-the-age-of-extremophiles"
+        },
+        {
           "id": "3daac6f980c6ab43",
           "title": "CZM Rewind: Abundance, Or How To Sell Tech Fascism To Liberals",
           "description": "Mia talks about the new Abundance movement, its ideas and how it operates as a Trojan horse for its funders Peter Thiel and the Koch Brothers.\n Join CZM in raising funds for Baby Blues Connection this holiday season and help ensure no parent navigates parenthood alone. Read more about BBC and donate in the link below 💙\n tinyurl.com/CZMDonateBBC\n Sources:\n https://thebaffler.com/latest/whats-the-matter-with-abundance-harris?ref=newintermag.com\n https://newintermag.com/abundance-big-techs-bid-for-the-democratic-party/#fn16\n https://archive.vn/zgPJ8\n https://therevolvingdoorproject.org/wp-content/uploads/2025/09/Abundance-Ecosystem-Report-Final.pdf\n https://www.semafor.com/article/08/17/2025/with-the-argument-the-left-gets-a-new-publication\n http://www.thinktankwatch.com/2022/01/washingtons-newest-think-tank-institute.html\n https://www.vcinfodocs.com/venture-capital-extremism\n https://therevolvingdoorproject.org/who-is-behind-the-growing-abundance-movement/\n https://www.vcinfodocs.com/the-tech-fascist-axis\n https://www.abundancedc.org/speakers\n https://www.vcinfodocs.com/the-tech-fascist-axis\n https://archive.vn/GKRmw#selection-377.0-377.19\n https://www.theargumentmag.com/about\n https://prospect.org/economy/2024-11-26-abundance-agenda-neoliberalisms-rebrand/\n https://www.reuters.com/legal/litigation/dc-attorney-general-inks-first-settlement-realpage-price-fixing-lawsuit-2025-06-02/\n https://www.economicliberties.us/press-release/economic-liberties-launches-2025-end-rental-price-fixing-campaign/\n https://bidenwhitehouse.archives.gov/cea/written-materials/2024/12/17/the-cost-of-anticompetitive-pricing-algorithms-in-rental-housing/\n https://www.justice.gov/archives/opa/pr/justice-department-sues-realpage-algorithmic-pricing-scheme-harms-millions-american-renters\n https://www.justice.gov/archives/opa/pr/justice-department-sues-realpage-algorithmic-pricing-scheme-harms-millions-american-renters\n https://techfascism.substack.com/p/the-network-state-and-infrastructure\nSee omnystudio.com/listener for privacy information.",
@@ -289,15 +298,6 @@
           "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/017f7fc7-6ef7-4cf1-b7d0-b5250005fea2/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
           "duration": "2175",
           "link": "https://omny.fm/shows/it-could-happen-here/labor-vs-ai-in-newsrooms"
-        },
-        {
-          "id": "1b8106eb47c2b64b",
-          "title": "CZM Rewind: CZM Book Club: \"Party Discipline\" by Cory Doctorow, Part Two",
-          "description": "Margaret continues to read Robert Evans a novella about the near future of tech, surveillance, and teenage rebellion.\n Original Air Date: June 15th, 2024\nSee omnystudio.com/listener for privacy information.",
-          "publishedAt": "2026-12-20T05:00:00.000Z",
-          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/8212c8d7-2b92-4aeb-aa5e-b51e016ea52a/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
-          "duration": "1714",
-          "link": "https://omny.fm/shows/it-could-happen-here/czm-rewind-czm-book-club-party-discipline-by-cory-doctorow-part-two"
         }
       ]
     },
